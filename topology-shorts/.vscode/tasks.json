@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"Manim: Preview episode 001","type":"shell","command":"uv run python tools/render.py --mode preview","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[],"group":{"kind":"build","isDefault":true}},
+    {"label":"Manim: Final episode 001","type":"shell","command":"uv run python tools/render.py --mode final","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]}
+  ]
+}

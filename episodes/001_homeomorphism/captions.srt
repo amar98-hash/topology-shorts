@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+A circle and a square boundary:
+the same topological space?
+
+2
+00:00:06,000 --> 00:00:13,000
+Draw rays from the center.
+Each ray meets both boundaries once.
+
+3
+00:00:13,000 --> 00:00:20,000
+Stretch points along the rays.
+No points merge or disappear.
+
+4
+00:00:20,000 --> 00:00:28,000
+Divide by the maximum absolute coordinate
+to map the circle to the square.
+
+5
+00:00:28,000 --> 00:00:37,000
+Divide by the Euclidean norm to reverse it.
+Both denominators are nonzero.
+
+6
+00:00:37,000 --> 00:00:44,000
+The maps undo each other.
+Both maps are continuous.
+
+7
+00:00:44,000 --> 00:00:52,000
+A continuous bijection with a continuous inverse:
+a homeomorphism.
+
+8
+00:00:52,000 --> 00:01:00,000
+Different geometry. Same topology.
+Next: loops that cannot shrink.

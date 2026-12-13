@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+media/
+exports/*
+!exports/.gitkeep
+assets/audio/*
+!assets/audio/.gitkeep
+*.log
